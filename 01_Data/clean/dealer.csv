@@ -1,0 +1,81 @@
+dealer_id,dealer_code,dealer_name,city,state,region,dealer_type,created_date,is_active,email,phone,credit_terms_days
+1,DLR-00001,Coimbatore Auto Parts - 1,Coimbatore,TN,SOUTH,RETAIL,11-08-2024,TRUE,dealer1@example.com,-9855165895,30
+2,DLR-00002,Visakhapatnam Auto Parts - 2,Visakhapatnam,AP,SOUTH,RETAIL,08-07-2024,TRUE,dealer2@example.com,-9873220738,0
+3,DLR-00003,New Delhi Auto Parts - 3,New Delhi,DL,NORTH,WHOLESALE,14-04-2024,TRUE,dealer3@example.com,-9858395599,15
+4,DLR-00004,Kochi Auto Parts - 4,Kochi,KL,SOUTH,RETAIL,31-07-2024,TRUE,dealer4@example.com,-9026574644,0
+5,DLR-00005,Noida Auto Parts - 5,Noida,UP,NORTH,RETAIL,08-05-2024,TRUE,dealer5@example.com,-9143969613,45
+6,DLR-00006,Bengaluru Auto Parts - 6,Bengaluru,KA,SOUTH,RETAIL,30-10-2023,TRUE,dealer6@example.com,-9924370305,30
+7,DLR-00007,Bengaluru Auto Parts - 7,Bengaluru,KA,SOUTH,RETAIL,25-08-2025,TRUE,dealer7@example.com,-9339736972,30
+8,DLR-00008,Bhubaneswar Auto Parts - 8,Bhubaneswar,OR,EAST,RETAIL,23-01-2024,TRUE,dealer8@example.com,-9674471703,30
+9,DLR-00009,Nagpur Auto Parts - 9,Nagpur,MH,WEST,WHOLESALE,18-08-2023,TRUE,dealer9@example.com,-9674926269,45
+10,DLR-00010,Kochi Auto Parts - 10,Kochi,KL,SOUTH,RETAIL,08-04-2023,TRUE,dealer10@example.com,-9805839495,15
+11,DLR-00011,Ahmedabad Auto Parts - 11,Ahmedabad,GJ,WEST,RETAIL,18-10-2023,TRUE,dealer11@example.com,-9396083047,30
+12,DLR-00012,Kolkata Auto Parts - 12,Kolkata,WB,EAST,RETAIL,27-09-2023,TRUE,dealer12@example.com,-9909292881,60
+13,DLR-00013,Bengaluru Auto Parts - 13,Bengaluru,KA,SOUTH,RETAIL,17-10-2025,TRUE,dealer13@example.com,-9935647960,15
+14,DLR-00014,New Delhi Auto Parts - 14,New Delhi,DL,NORTH,RETAIL,25-03-2025,TRUE,dealer14@example.com,-9242909642,60
+15,DLR-00015,Mysuru Auto Parts - 15,Mysuru,KA,SOUTH,WHOLESALE,25-09-2024,FALSE,dealer15@example.com,-9343755818,30
+16,DLR-00016,Visakhapatnam Auto Parts - 16,Visakhapatnam,AP,SOUTH,WHOLESALE,28-07-2025,TRUE,dealer16@example.com,-9207093758,30
+17,DLR-00017,Mysuru Auto Parts - 17,Mysuru,KA,SOUTH,RETAIL,30-10-2025,TRUE,dealer17@example.com,-9305169454,45
+18,DLR-00018,Bhubaneswar Auto Parts - 18,Bhubaneswar,OR,EAST,RETAIL,11-07-2024,TRUE,dealer18@example.com,-9803805292,30
+19,DLR-00019,Kochi Auto Parts - 19,Kochi,KL,SOUTH,RETAIL,09-06-2025,FALSE,dealer19@example.com,-9913135269,45
+20,DLR-00020,Hyderabad Auto Parts - 20,Hyderabad,TG,SOUTH,RETAIL,14-03-2024,TRUE,dealer20@example.com,-9143034003,30
+21,DLR-00021,New Delhi Auto Parts - 21,New Delhi,DL,NORTH,WHOLESALE,26-04-2023,TRUE,dealer21@example.com,-9045191275,30
+22,DLR-00022,Ahmedabad Auto Parts - 22,Ahmedabad,GJ,WEST,RETAIL,22-10-2025,TRUE,dealer22@example.com,-9728020252,45
+23,DLR-00023,Lucknow Auto Parts - 23,Lucknow,UP,NORTH,RETAIL,24-05-2025,TRUE,dealer23@example.com,-9006056023,0
+24,DLR-00024,Jaipur Auto Parts - 24,Jaipur,RJ,NORTH,RETAIL,28-03-2024,TRUE,dealer24@example.com,-9163411092,30
+25,DLR-00025,Kolkata Auto Parts - 25,Kolkata,WB,EAST,RETAIL,13-01-2023,TRUE,dealer25@example.com,-9723000932,15
+26,DLR-00026,Visakhapatnam Auto Parts - 26,Visakhapatnam,AP,SOUTH,RETAIL,05-06-2023,TRUE,dealer26@example.com,-9928593201,30
+27,DLR-00027,Coimbatore Auto Parts - 27,Coimbatore,TN,SOUTH,RETAIL,20-02-2023,TRUE,dealer27@example.com,-9621617366,30
+28,DLR-00028,Hyderabad Auto Parts - 28,Hyderabad,TG,SOUTH,RETAIL,16-02-2023,TRUE,dealer28@example.com,-9280978104,30
+29,DLR-00029,Bhubaneswar Auto Parts - 29,Bhubaneswar,OR,EAST,RETAIL,05-11-2023,TRUE,dealer29@example.com,-9296741985,45
+30,DLR-00030,Noida Auto Parts - 30,Noida,UP,NORTH,RETAIL,23-03-2024,FALSE,dealer30@example.com,-9960875266,60
+31,DLR-00031,Kochi Auto Parts - 31,Kochi,KL,SOUTH,RETAIL,24-03-2024,TRUE,dealer31@example.com,-9441537801,45
+32,DLR-00032,Hyderabad Auto Parts - 32,Hyderabad,TG,SOUTH,RETAIL,29-11-2025,FALSE,dealer32@example.com,-9674236053,30
+33,DLR-00033,New Delhi Auto Parts - 33,New Delhi,DL,NORTH,RETAIL,25-09-2025,TRUE,dealer33@example.com,-9977612776,15
+34,DLR-00034,Jaipur Auto Parts - 34,Jaipur,RJ,NORTH,RETAIL,04-01-2023,TRUE,dealer34@example.com,-9114470771,30
+35,DLR-00035,Kolkata Auto Parts - 35,Kolkata,WB,EAST,WHOLESALE,05-10-2023,TRUE,dealer35@example.com,-9298621609,30
+36,DLR-00036,Cuttack Auto Parts - 36,Cuttack,OR,EAST,WHOLESALE,05-02-2024,TRUE,dealer36@example.com,-9077267581,60
+37,DLR-00037,Kolkata Auto Parts - 37,Kolkata,WB,EAST,RETAIL,16-01-2024,TRUE,dealer37@example.com,-9307074957,15
+38,DLR-00038,Bhubaneswar Auto Parts - 38,Bhubaneswar,OR,EAST,RETAIL,07-11-2025,TRUE,dealer38@example.com,-9397705064,30
+39,DLR-00039,Hyderabad Auto Parts - 39,Hyderabad,TG,SOUTH,RETAIL,05-06-2023,TRUE,dealer39@example.com,-9162072463,30
+40,DLR-00040,Visakhapatnam Auto Parts - 40,Visakhapatnam,AP,SOUTH,RETAIL,20-02-2024,TRUE,dealer40@example.com,-9676433231,45
+41,DLR-00041,Coimbatore Auto Parts - 41,Coimbatore,TN,SOUTH,WHOLESALE,07-03-2023,TRUE,dealer41@example.com,-9756384602,15
+42,DLR-00042,Chennai Auto Parts - 42,Chennai,TN,SOUTH,RETAIL,28-01-2024,TRUE,dealer42@example.com,-9199949313,0
+43,DLR-00043,Kochi Auto Parts - 43,Kochi,KL,SOUTH,RETAIL,17-09-2024,TRUE,dealer43@example.com,-9684573573,45
+44,DLR-00044,Nagpur Auto Parts - 44,Nagpur,MH,WEST,RETAIL,22-05-2025,TRUE,dealer44@example.com,-9988508113,60
+45,DLR-00045,Kolkata Auto Parts - 45,Kolkata,WB,EAST,RETAIL,30-10-2024,TRUE,dealer45@example.com,-9029689579,30
+46,DLR-00046,Pune Auto Parts - 46,Pune,MH,WEST,RETAIL,25-06-2025,TRUE,dealer46@example.com,-9691148302,15
+47,DLR-00047,Jaipur Auto Parts - 47,Jaipur,RJ,NORTH,RETAIL,06-11-2025,TRUE,dealer47@example.com,-9454461623,60
+48,DLR-00048,Kolkata Auto Parts - 48,Kolkata,WB,EAST,WHOLESALE,24-08-2023,TRUE,dealer48@example.com,-9023374327,15
+49,DLR-00049,New Delhi Auto Parts - 49,New Delhi,DL,NORTH,RETAIL,11-07-2025,TRUE,dealer49@example.com,-9736465193,30
+50,DLR-00050,Lucknow Auto Parts - 50,Lucknow,UP,NORTH,RETAIL,30-03-2025,TRUE,dealer50@example.com,-9071897991,0
+51,DLR-00051,New Delhi Auto Parts - 51,New Delhi,DL,NORTH,RETAIL,16-11-2025,TRUE,dealer51@example.com,-9040934009,45
+52,DLR-00052,Kolkata Auto Parts - 52,Kolkata,WB,EAST,WHOLESALE,23-07-2023,TRUE,dealer52@example.com,-9067491622,15
+53,DLR-00053,Visakhapatnam Auto Parts - 53,Visakhapatnam,AP,SOUTH,WHOLESALE,12-03-2023,FALSE,dealer53@example.com,-9968387702,30
+54,DLR-00054,Kolkata Auto Parts - 54,Kolkata,WB,EAST,RETAIL,06-01-2023,TRUE,dealer54@example.com,-9061067790,15
+55,DLR-00055,Surat Auto Parts - 55,Surat,GJ,WEST,RETAIL,01-09-2024,TRUE,dealer55@example.com,-9788150628,30
+56,DLR-00056,Mysuru Auto Parts - 56,Mysuru,KA,SOUTH,RETAIL,10-09-2023,TRUE,dealer56@example.com,-9767497253,30
+57,DLR-00057,Jaipur Auto Parts - 57,Jaipur,RJ,NORTH,WHOLESALE,02-05-2025,TRUE,dealer57@example.com,-9125614721,60
+58,DLR-00058,Hyderabad Auto Parts - 58,Hyderabad,TG,SOUTH,RETAIL,30-06-2024,TRUE,dealer58@example.com,-9014306513,15
+59,DLR-00059,New Delhi Auto Parts - 59,New Delhi,DL,NORTH,WHOLESALE,24-05-2023,FALSE,dealer59@example.com,-9104037912,15
+60,DLR-00060,Hyderabad Auto Parts - 60,Hyderabad,TG,SOUTH,RETAIL,23-02-2025,TRUE,dealer60@example.com,-9834564147,45
+61,DLR-00061,Noida Auto Parts - 61,Noida,UP,NORTH,RETAIL,12-09-2023,TRUE,dealer61@example.com,-9692700136,30
+62,DLR-00062,Coimbatore Auto Parts - 62,Coimbatore,TN,SOUTH,RETAIL,21-10-2024,TRUE,dealer62@example.com,-9773142771,15
+63,DLR-00063,Kolkata Auto Parts - 63,Kolkata,WB,EAST,RETAIL,13-06-2025,TRUE,dealer63@example.com,-9428033153,30
+64,DLR-00064,Pune Auto Parts - 64,Pune,MH,WEST,WHOLESALE,15-04-2024,TRUE,dealer64@example.com,-9228121304,0
+65,DLR-00065,Jaipur Auto Parts - 65,Jaipur,RJ,NORTH,RETAIL,27-08-2024,TRUE,dealer65@example.com,-9911506025,30
+66,DLR-00066,Kochi Auto Parts - 66,Kochi,KL,SOUTH,RETAIL,22-12-2023,TRUE,dealer66@example.com,-9880530879,30
+67,DLR-00067,Kochi Auto Parts - 67,Kochi,KL,SOUTH,RETAIL,27-11-2025,TRUE,dealer67@example.com,-9693533226,15
+68,DLR-00068,Kochi Auto Parts - 68,Kochi,KL,SOUTH,RETAIL,22-11-2024,TRUE,dealer68@example.com,-9770852810,30
+69,DLR-00069,Surat Auto Parts - 69,Surat,GJ,WEST,WHOLESALE,23-10-2024,TRUE,dealer69@example.com,-9774630908,30
+70,DLR-00070,Pune Auto Parts - 70,Pune,MH,WEST,RETAIL,16-05-2023,FALSE,dealer70@example.com,-9264982496,15
+71,DLR-00071,Bengaluru Auto Parts - 71,Bengaluru,KA,SOUTH,WHOLESALE,01-05-2024,FALSE,dealer71@example.com,-9715492060,30
+72,DLR-00072,Jaipur Auto Parts - 72,Jaipur,RJ,NORTH,WHOLESALE,25-02-2023,TRUE,dealer72@example.com,-9638479288,60
+73,DLR-00073,Hyderabad Auto Parts - 73,Hyderabad,TG,SOUTH,RETAIL,16-05-2023,TRUE,dealer73@example.com,-9864309632,30
+74,DLR-00074,Kochi Auto Parts - 74,Kochi,KL,SOUTH,RETAIL,15-11-2023,TRUE,dealer74@example.com,-9057152179,0
+75,DLR-00075,Kochi Auto Parts - 75,Kochi,KL,SOUTH,WHOLESALE,20-08-2023,FALSE,dealer75@example.com,-9373432572,30
+76,DLR-00076,Jaipur Auto Parts - 76,Jaipur,RJ,NORTH,RETAIL,03-12-2025,TRUE,dealer76@example.com,-9351312285,30
+77,DLR-00077,Visakhapatnam Auto Parts - 77,Visakhapatnam,AP,SOUTH,RETAIL,27-10-2025,TRUE,dealer77@example.com,-9087790827,15
+78,DLR-00078,Hyderabad Auto Parts - 78,Hyderabad,TG,SOUTH,RETAIL,02-07-2024,TRUE,dealer78@example.com,-9710563245,30
+79,DLR-00079,Surat Auto Parts - 79,Surat,GJ,WEST,RETAIL,25-08-2024,TRUE,dealer79@example.com,-9395947277,30
+80,DLR-00080,Coimbatore Auto Parts - 80,Coimbatore,TN,SOUTH,RETAIL,12-10-2023,FALSE,dealer80@example.com,-9392968229,30
