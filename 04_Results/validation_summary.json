@@ -1,0 +1,9 @@
+{
+    "Quantity cannot be negative": 11,
+    "Invalid product_id": 4,
+    "Invalid quantity type": 8,
+    "Invalid dealer_id": 3,
+    "Total records": 900,
+    "Clean records": 874,
+    "Reject reocrds": 26
+}
