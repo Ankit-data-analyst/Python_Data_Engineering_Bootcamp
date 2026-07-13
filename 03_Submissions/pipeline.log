@@ -1,0 +1,8 @@
+2026-07-12 23:45:49,700 | INFO | Stage=PIPELINE_START
+2026-07-12 23:45:49,700 | INFO | Stage=DOWNLOAD | File=dirty/dealer.csv
+2026-07-12 23:45:50,968 | INFO | Download Successful
+2026-07-12 23:45:50,970 | INFO | Stage=COMPLETE | Clean=79 | Rejected=1
+2026-07-12 23:45:50,970 | INFO | Stage=PIPELINE_END
+2026-07-12 23:49:27,336 | INFO | Stage=PIPELINE_START
+2026-07-12 23:49:27,336 | INFO | Stage=DOWNLOAD | File=dirty/dealer.csv
+2026-07-12 23:49:28,577 | INFO | Download Successful
