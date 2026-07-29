@@ -25,7 +25,9 @@ def safe_float(value):
 #Strip the whitspace
 def strip_whitespace(str):
     return str.strip()
-with open('/home/data02/Downloads/Python/01_Data/dirty/dealer.csv',newline='') as f_read, open('/home/data02/Downloads/Python/04_Results/clean_dealer_preview.csv',mode='w',newline='') as f_write_clean, open('/home/data02/Downloads/Python/04_Results/reject_dealer_preview.csv',mode='w',newline='') as f_write_reject:
+root_path = '/home/data02/Downloads/Python/'
+# root_path = '../'
+with open(root_path+'01_Data/dirty/dealer.csv',newline='') as f_read, open(root_path+'04_Results/clean_dealer_preview.csv',mode='w',newline='') as f_write_clean, open(root_path+'04_Results/reject_dealer_preview.csv',mode='w',newline='') as f_write_reject:
     reader = csv.DictReader(f_read)
     clean = csv.DictWriter(f_write_clean,fieldnames=reader.fieldnames)
     clean.writeheader()

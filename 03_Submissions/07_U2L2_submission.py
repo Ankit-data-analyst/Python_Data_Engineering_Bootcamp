@@ -93,12 +93,10 @@ def validate_and_load(row):
     valid, errors = validate_row(cleaned)
 
     if valid:
-
         logging.info(f"Stage=LOAD | inventory_id={inventory_id} | dealer_id={dealer_id} | product_id={product_id} | Action=Loaded")
         return cleaned
 
     else:
-
         logging.error(f"Stage=LOAD | inventory_id={inventory_id} | dealer_id={dealer_id} | product_id={product_id} | Errors={','.join(errors)} | Action=Rejected")
         return None
 

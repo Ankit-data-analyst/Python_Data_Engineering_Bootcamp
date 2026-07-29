@@ -41,7 +41,7 @@ conn = psycopg2.connect(
     database=os.getenv("db_name"),
     user=os.getenv("user"),
     password=os.getenv("password"),
-    port=os.getenv("port", 5432)
+    port= 5432
 )
 
 cursor = conn.cursor()
